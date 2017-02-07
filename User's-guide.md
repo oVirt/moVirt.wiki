@@ -71,7 +71,7 @@ Consists of
 * moVirt uses recently fetched data to compute the dashboard compared to the oVirt's webadmin which uses average over the last 5 minutes.
 * Dashboard is affected by the settings, i.e. by the queries and by the number of vms/events downloaded
 
-<img src="https://github.com/suomiy/moVirt/blob/readme/images/screenshots/dashboard.png" align="center">
+<img src="https://github.com/matobet/moVirt/blob/master/images/screenshots/dashboard.png" align="center">
 
 <br/>
 ##Explanation of Dashboard
@@ -80,7 +80,7 @@ Both tablet and phone version include physical resources and running vms utiliza
 
 They will be described bellow.
 
-| <img src = https://github.com/suomiy/moVirt/blob/readme/images/dashboard/physical.png> | <img src = https://github.com/suomiy/moVirt/blob/readme/images/dashboard/virtual.png> |
+| <img src = https://github.com/matobet/moVirt/blob/master/images/dashboard/physical.png> | <img src = https://github.com/matobet/moVirt/blob/master/images/dashboard/virtual.png> |
 |:---:|:---:| 
 
 ### Physical Resources
@@ -102,7 +102,7 @@ They will be described bellow.
 [2]: Maximum number of cores that can be allocated to  all Virtual Machines<br/>
 [3]: Physical cores of all Hosts 
 
-<img src="https://github.com/suomiy/moVirt/blob/readme/images/dashboard/physical_cpu_donut.png" height="400px" align="center">
+<img src="https://github.com/matobet/moVirt/blob/master/images/dashboard/physical_cpu_donut.png" height="400px" align="center">
 
 #### Physical Memory
 
@@ -121,7 +121,7 @@ They will be described bellow.
 [2]: Total memory of all Virtual Machines<br/>
 [3]: Total memory of all Hosts 
 
-<img src="https://github.com/suomiy/moVirt/blob/readme/images/dashboard/physical_memory_donut.png" height="400px" align="center">
+<img src="https://github.com/matobet/moVirt/blob/master/images/dashboard/physical_memory_donut.png" height="400px" align="center">
 
 
 #### Physical Storage
@@ -135,7 +135,7 @@ They will be described bellow.
 
 [1]: applies to Data Storage Domains with status ACTIVE
 
-<img src="https://github.com/suomiy/moVirt/blob/readme/images/dashboard/physical_storage_donut.png" height="400px" align="center">
+<img src="https://github.com/matobet/moVirt/blob/master/images/dashboard/physical_storage_donut.png" height="400px" align="center">
 
 ### Running Vms
 
@@ -150,7 +150,7 @@ They will be described bellow.
 
 [1]: Virtual Machines with status UP
 
-<img src="https://github.com/suomiy/moVirt/blob/readme/images/dashboard/virtual_cpu_donut.png" height="400px" align="center">
+<img src="https://github.com/matobet/moVirt/blob/master/images/dashboard/virtual_cpu_donut.png" height="400px" align="center">
 
 #### VMs Memory
 
@@ -163,7 +163,7 @@ They will be described bellow.
 
 [1]: Virtual Machines with status UP
 
-<img src="https://github.com/suomiy/moVirt/blob/readme/images/dashboard/virtual_memory_donut.png" height="400px" align="center">
+<img src="https://github.com/matobet/moVirt/blob/master/images/dashboard/virtual_memory_donut.png" height="400px" align="center">
 
 #### VMs Storage
 
@@ -176,4 +176,4 @@ They will be described bellow.
 
 [1]: Does not include snapshots
 
-<img src="https://github.com/suomiy/moVirt/blob/readme/images/dashboard/virtual_storage_donut.png" height="400px" align="center">
+<img src="https://github.com/matobet/moVirt/blob/master/images/dashboard/virtual_storage_donut.png" height="400px" align="center">
