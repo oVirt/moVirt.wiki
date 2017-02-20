@@ -20,10 +20,14 @@ You can also set **optional settings**:
 * **Connection Notifications**: shows notification first time the connection is lost
 * **Periodic Sync**: periodic sync when the device is online
 * **Sync Interval**: interval in minutes
-* **Max events locally**: the maximum number of events stored locally  
+* **Max events polled<sup>1</sup>**: the maximum number of events polled in each main sync or on main events tab
+* **Max events stored<sup>1</sup>**: the maximum number of events stored on a device
+
 * **Events Search Query**: poll events for the search query. E.g. severity > warning, see [API 3.0 Documentation](https://access.redhat.com/documentation/en-US/Red_Hat_Enterprise_Virtualization/3.0/html/Administration_Guide/Search_Appendix.html#Administration_Guide-Syntax_Search-Search_Events) for syntax.
 * **Max VMs polled**: maximum number of VMs polled.  
 * **VMs Search Query**: poll VMs for the search query. E.g. name = "production", see [API 3.0 Documentation](https://access.redhat.com/documentation/en-US/Red_Hat_Enterprise_Virtualization/3.0/html/Administration_Guide/Search_Appendix.html#Administration_Guide-Syntax_Search-Search_VMs) for syntax.
+
+**[1]**: max polled = max stored before moVirt 1.8 
 
 
 ## Remote Consoles
