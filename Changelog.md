@@ -1,5 +1,5 @@
 ####v1.7:
-* enhanced dashboard + a documentation written explaining how the values are actually calculated [2]
+* enhanced dashboard + [documentation](https://github.com/matobet/moVirt/wiki/User's-guide#dashboard) a  written explaining how the values are actually calculated
 * support for signed certificates for communication with oVirt API (e.g. not self signed ones)
 * support for SPICE + VNC and made SPICE connection more stable
 * many smaller enhancements/fixes
