@@ -4,6 +4,9 @@
 * SPICE may not work well with SSL on Android 5.+
 * Certificates may not work on Android 4.1 (use "Ignore certificate checking" in advanced connection settings).
 
+#### v1.7:
+* Disks do not work in oVirt 4.0.1 - 4.0.9
+
 #### v0.2 - v1.6:
 * Consoles may not work in oVirt 4.0.+
 
