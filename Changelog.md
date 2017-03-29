@@ -1,41 +1,41 @@
-####v1.7:
+#### v1.7:
 * enhanced dashboard + [documentation](https://github.com/matobet/moVirt/wiki/User's-guide#dashboard) a  written explaining how the values are actually calculated
 * support for signed certificates for communication with oVirt API (e.g. not self signed ones)
 * support for SPICE + VNC and made SPICE connection more stable
 * many smaller enhancements/fixes
 
-####v1.6:
+#### v1.6:
 * Added full support of v4 API and SSO OAuth2
 * Fixes Authenticator and minor bugs
 * Removed basic authentication
 
-####v1.5:
+#### v1.5:
 * Added support of the 4.0 engine
 
-####v1.4:
+#### v1.4:
 * Added new dashboard functionality (virtual consumption, clickable cpu/memory consumption)
 * Dashboard's statuses now reflect state of vms, hosts, etc. instead of events.
 * Better UI (dashboard, adding/editing triggers)
 * Better sorting in lists
 * Memory units are now displayed correctly
 
-####v1.3:
+#### v1.3:
 * Added support for snapshots
 * Enhanced UI (added search button, alignments, colors)
 * Disks and Nics are downloaded in the main download loop making them browsable in offline mode
 * Minimal Android version moved to 4.1
 
-####v1.2:
+#### v1.2:
 * Added basic support for storage
 * Fixes in augmented reality (scan code) part
 
-####v1.1:
+#### v1.1:
 * Added max utilized resources and overview of issues to the dashboard
 * Now can survive even completely broken response from the REST API
 * Better error handling
 * Better UX for the connection settings
 
-####v0.2:
+#### v0.2:
 * Added augmented reality.
 * Added icons for events.
 * Refresh button on every screen.
