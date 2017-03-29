@@ -78,7 +78,7 @@ Consists of
 <img src="https://github.com/matobet/moVirt/blob/master/images/screenshots/dashboard.png" align="center">
 
 <br/>
-##Explanation of Dashboard
+## Explanation of Dashboard
 
 Both tablet and phone version include physical resources and running vms utilization. 
 
