@@ -34,12 +34,12 @@ You can also set **optional settings**:
 
 Follow these steps to connect to remote console:
 
-#####VNC
+##### VNC
 * Install [bVNC](https://play.google.com/store/apps/details?id=com.iiordanov.freebVNC) from Google Play
 * Start up VM and refresh it in moVirt
 * Click Vnc Console button in VM's menu
 
-#####SPICE
+##### SPICE
 * Install [aSPICE](https://play.google.com/store/apps/details?id=com.iiordanov.freeaSPICE) from Google Play
 * Start up VM and refresh it in moVirt
 * Click Spice Console button in VM's menu
