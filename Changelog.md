@@ -1,8 +1,11 @@
+#### v1.7.1:
+* Fixes disk loading in 4.0.z stream of oVirt.
+
 #### v1.7:
-* enhanced dashboard + [documentation](https://github.com/oVirt/moVirt/wiki/User's-guide#dashboard) a  written explaining how the values are actually calculated
-* support for signed certificates for communication with oVirt API (e.g. not self signed ones)
-* support for SPICE + VNC and made SPICE connection more stable
-* many smaller enhancements/fixes
+* Enhanced dashboard + [documentation](https://github.com/oVirt/moVirt/wiki/User's-guide#dashboard) a  written explaining how the values are actually calculated
+* Support for signed certificates for communication with oVirt API (e.g. not self signed ones)
+* Support for SPICE + VNC and made SPICE connection more stable
+* Many smaller enhancements/fixes
 
 #### v1.6:
 * Added full support of v4 API and SSO OAuth2
