@@ -1,3 +1,14 @@
+#### v2.0:
+* Added support for multiple accounts and settings
+* Actions/lists/dashboards are now filtered by selecting accounts/clusters in the left drawer
+* Event lists are now correctly working for single vm, host, etc..
+* Better syncing and network detection
+* Cleaner ui design and connection settings
+* Enhanced security and support for certificates (import from file)
+* Sorting and filtering made more usable
+* More descriptive errors
+* Other small enhancements and bug fixes
+
 #### v1.7.1:
 * Fixes disk loading in 4.0.z stream of oVirt.
 
