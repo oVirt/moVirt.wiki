@@ -1,5 +1,5 @@
 #### v2.0:
-* Added support for multiple accounts and settings
+* Added support for multiple multiple oVirt installations and settings
 * Actions/lists/dashboards are now filtered by selecting accounts/clusters in the left drawer
 * Event lists are now correctly working for single vm, host, etc..
 * Better syncing and network detection
