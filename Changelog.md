@@ -8,6 +8,8 @@
 * Sorting and filtering made more usable
 * More descriptive errors
 * Other small enhancements and bug fixes
+* _Breaking Changes_:
+  *  old moVirt accounts are incompatible with this release
 
 #### v1.7.1:
 * Fixes disk loading in 4.0.z stream of oVirt.
