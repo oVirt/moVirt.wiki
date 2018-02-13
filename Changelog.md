@@ -1,3 +1,6 @@
+#### v2.0.1:
+* fixed few bugs
+
 #### v2.0:
 * Added support for multiple oVirt installations and settings
 * Actions/lists/dashboards are now filtered by selecting accounts/clusters in the left drawer
