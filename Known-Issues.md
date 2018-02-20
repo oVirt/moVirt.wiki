@@ -3,9 +3,12 @@
 * Non-admin users support currently disabled.
 * SPICE may not work well with SSL on Android 5.+
 * Certificates may not work on Android 4.1 (use "Ignore certificate checking" in advanced connection settings).
+* SSLException on Android 4.4 when TLSv1 is dissabled on the engine
 
+#### v2.0.2
+* statistics may fail to fetch in oVirt 4.2.+ (see [#301](https://github.com/oVirt/moVirt/issues/301)).
 
-#### v1.6 -v 2.0.1
+#### v1.6 -v2.0.1
 * statistics and dashboard do not work correctly in oVirt 4.2.+
 
 #### v1.7:
