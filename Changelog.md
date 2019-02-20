@@ -1,3 +1,6 @@
+#### v2.0.6:
+* bug fixes
+
 #### v2.0.2:
 * fixed statistics fetching on vms/hosts
 
