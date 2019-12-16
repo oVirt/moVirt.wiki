@@ -3,13 +3,13 @@
 * Renamed Stop as Power Off action.
 
 #### v2.0.3:
-* bug fixes
+* Bug fixes
 
 #### v2.0.2:
-* fixed statistics fetching on vms/hosts
+* Fixed statistics fetching on vms/hosts
 
 #### v2.0.1:
-* fixed few bugs
+* Fixed few bugs
 
 #### v2.0:
 * Added support for multiple oVirt installations and settings
