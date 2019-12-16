@@ -1,6 +1,6 @@
 #### v2.1:
 * Added Shutdown action for graceful shutting down of VMs.
-* Renamed stop as Power Off action.
+* Renamed Stop as Power Off action.
 
 #### v2.0.3:
 * bug fixes
